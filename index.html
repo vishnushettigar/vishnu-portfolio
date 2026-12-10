@@ -1,314 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vishnu Shettigar — Senior Software Engineer</title>
-  <meta name="description" content="Senior Software Engineer with 7+ years building scalable backend systems. Python, Golang, TypeScript. Currently at Netskope." />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vishnu Shettigar, a staff software engineer and generalist in Bengaluru. Selected work on APIs, infrastructure, and event-driven systems.">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>Vishnu Shettigar — Staff Software Engineer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- NAVBAR -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo">vishnu-shettigar</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">about</a></li>
-        <li><a href="#experience">experience</a></li>
-        <li><a href="#skills">skills</a></li>
-        <li><a href="#education">education</a></li>
-        <li><a href="#personal">personal</a></li>
-        <li><a href="#contact">contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-inner">
-      <p class="hero-prompt">visitor@portfolio:~$ <span>whoami</span></p>
-      <h1 class="hero-name">
-        Vishnu Shettigar<span class="cursor"></span>
-      </h1>
-      <p class="hero-name-orig">// Vishnumurthy — goes by Vishnu Shettigar online</p>
-      <p class="hero-role">Senior Software Engineer</p>
-      <p class="hero-tagline">7+ years · backend systems · generalist · Bangalore</p>
-      <div class="hero-btns">
-        <a href="#experience" class="btn btn-primary">./view-work</a>
-        <a href="#contact" class="btn btn-secondary">./contact-me</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#hero"><span aria-hidden="true">vs.</span> Vishnu Shettigar</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="hero" class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <p class="label hero-label"><span class="dot"></span> Staff Software Engineer · Bengaluru, India</p>
+        <h1 id="hero-title">I like figuring out <em>how things work.</em></h1>
+        <p class="intro">I’m Vishnu, a staff software engineer at Netskope. I work on APIs, cloud infrastructure, and the systems behind them. Beyond work, I’m usually tinkering with a tool I’ve just picked up.</p>
+        <a class="button" href="#work">See selected work <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">about_me.md</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>7+ years of experience developing and maintaining software across multiple products. I'm a generalist — enjoy working across the stack, picking up new tools fast, finding patterns across domains.</p>
-          <p>Skilled in working with databases, APIs, and modern software tooling. Comfortable driving projects end-to-end or collaborating with cross-functional teams.</p>
-          <div class="currently-card">
-            <span class="currently-label"># status</span>
-            <p>Having the absolute best time tinkering with <strong>Claude Code</strong> — using AI as a coding collaborator. It's changed how I think about building things.</p>
+      <figure class="trace">
+        <div class="trace-top label"><span>API gateway / Netskope</span><span class="dot"></span></div>
+        <div class="trace-body">
+          <div class="metric">60<span>ms</span></div>
+          <p class="trace-caption">p99 response time, down from 500 ms</p>
+          <div class="bars" aria-hidden="true">
+            <div><span>Before</span><i></i></div>
+            <div><span>After</span><i></i></div>
           </div>
         </div>
-        <div class="about-highlights">
-          <div class="highlight-card">
-            <span class="hl-key">experience</span>
-            <span class="hl-val">7+ years</span>
-          </div>
-          <div class="highlight-card">
-            <span class="hl-key">focus</span>
-            <span class="hl-val">backend</span>
-          </div>
-          <div class="highlight-card">
-            <span class="hl-key">style</span>
-            <span class="hl-val">generalist</span>
-          </div>
-          <div class="highlight-card">
-            <span class="hl-key">cloud</span>
-            <span class="hl-val">AWS</span>
-          </div>
-        </div>
+        <figcaption class="label">Gateway latency before and after optimization</figcaption>
+      </figure>
+    </section>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <a href="#experience">Career timeline <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section">
-    <div class="container">
-      <h2 class="section-title">experience.log</h2>
+      <div class="work-grid">
+        <article>
+          <p class="label">Netskope · Performance</p>
+          <h3>A faster API gateway</h3>
+          <p>Cut p99 response time from 500 ms to 60 ms on a multi-tenant gateway that serves customer-facing APIs.</p>
+        </article>
+        <article>
+          <p class="label">Netskope · Infrastructure</p>
+          <h3>A phased move to gRPC</h3>
+          <p>Led the audit logging service’s migration from REST to gRPC, shifting traffic in phases. I also lead work to move self-hosted infrastructure to AWS.</p>
+        </article>
+        <article>
+          <p class="label">Signeasy · Event-driven systems</p>
+          <h3>Usage reporting on AWS</h3>
+          <p>Built a serverless reporting pipeline with SQS, Lambda, and Timestream. I also moved user notifications to a serverless publish–subscribe architecture.</p>
+        </article>
+      </div>
+    </section>
+    <section id="experience" class="experience wrap" aria-labelledby="experience-title">
+      <h2 id="experience-title">Career timeline</h2>
       <div class="timeline">
-
-        <div class="tcard">
-          <div class="tcard-header">
-            <div class="tcard-dot red"></div>
-            <div class="tcard-dot amber"></div>
-            <div class="tcard-dot green"></div>
-            <span class="tcard-company-name">netskope_inc.sh</span>
-            <span class="tcard-period">Aug 2023&ndash;Present</span>
+        <details open>
+          <summary><span class="company">Netskope</span><span class="period label">Aug 2023 – Present</span></summary>
+          <div class="role">
+            <p><strong>Staff Software Engineer</strong> · Current</p>
+            <p><strong>Senior Software Engineer</strong> · From May 2024</p>
+            <p>Leading the shift to AWS and led the audit logging migration to gRPC.</p>
+            <p><strong>Software Engineer</strong> · Aug 2023 – Apr 2024</p>
+            <p>Improved API gateway latency, logging, and traceability across services.</p>
           </div>
-          <div class="tcard-body">
-            <div class="tsubrole">
-              <div class="tsubrole-header">
-                <span class="tsubrole-title">Senior Software Engineer</span>
-                <span class="tsubrole-period">May 2024 – Present</span>
-              </div>
-              <ul class="tcard-bullets">
-                <li>Leading shift from self-hosted infrastructure to the AWS platform.</li>
-                <li>Led migration of audit logging service from REST APIs to gRPC with a phased traffic migration strategy.</li>
-              </ul>
-            </div>
-            <div class="tsubrole">
-              <div class="tsubrole-header">
-                <span class="tsubrole-title">Software Engineer</span>
-                <span class="tsubrole-period">Aug 2023 – Apr 2024</span>
-              </div>
-              <ul class="tcard-bullets">
-                <li>Part of the API Gateway team — interface for all customer-facing backend APIs on a multi-tenant architecture.</li>
-                <li>Optimized API Gateway latency, reducing p99 response time by 90% (500ms → 60ms).</li>
-                <li>Worked on improving logging and traceability across services.</li>
-              </ul>
-            </div>
+        </details>
+        <details>
+          <summary><span class="company">Signeasy</span><span class="period label">Aug 2021 – Jul 2023</span></summary>
+          <div class="role">
+            <p><strong>Software Engineer</strong></p>
+            <p>Designed APIs and backend services for an e-signature platform, built serverless reporting and notifications, and revamped the team management service.</p>
           </div>
-        </div>
-
-        <div class="tcard">
-          <div class="tcard-header">
-            <div class="tcard-dot red"></div>
-            <div class="tcard-dot amber"></div>
-            <div class="tcard-dot green"></div>
-            <span class="tcard-company-name">signeasy.sh</span>
-            <span class="tcard-period">Aug 2021&ndash;Jul 2023</span>
+        </details>
+        <details>
+          <summary><span class="company">Verloop.io</span><span class="period label">Nov 2020 – Jul 2021</span></summary>
+          <div class="role">
+            <p><strong>Software Engineer</strong></p>
+            <p>Helped customers launch chatbot integrations, connected third-party APIs and CRMs, and automated manual steps in the bot-building process. Used GCP monitoring to optimize Flask services.</p>
           </div>
-          <div class="tcard-body">
-            <p class="tcard-role">Software Engineer</p>
-            <ul class="tcard-bullets">
-              <li>Worked on multiple microservices for the E-Signature platform — designing APIs and building backend services.</li>
-              <li>Migrated user notification service from microservice pattern to serverless pub-sub architecture using AWS SNS, SQS, and Lambda.</li>
-              <li>Built a completely serverless event-driven system to gather Usage Reports using SQS, Lambda, Timestream (NoSQL timeseries DB), and API Gateway.</li>
-              <li>Revamped the microservice handling all team management features of Signeasy.</li>
-            </ul>
+        </details>
+        <details>
+          <summary><span class="company">Mangalore Infotech Solutions</span><span class="period label">Jul 2018 – Nov 2020</span></summary>
+          <div class="role">
+            <p><strong>Software Engineer · UniCourt India</strong></p>
+            <p>Improved search indexing performance by up to 50% and REST API performance by 40% using asyncio. Helped migrate the application from Flask to FastAPI.</p>
           </div>
-        </div>
-
-        <div class="tcard">
-          <div class="tcard-header">
-            <div class="tcard-dot red"></div>
-            <div class="tcard-dot amber"></div>
-            <div class="tcard-dot green"></div>
-            <span class="tcard-company-name">verloop_io.sh</span>
-            <span class="tcard-period">Nov 2020&ndash;Jul 2021</span>
-          </div>
-          <div class="tcard-body">
-            <p class="tcard-role">Software Engineer</p>
-            <ul class="tcard-bullets">
-              <li>Part of the team helping customers go live with chatbot integration.</li>
-              <li>Worked extensively on integrating 3rd party APIs and CRM integrations.</li>
-              <li>Gained experience in GCP log/metric monitoring and worked on optimising backend services using Flask.</li>
-              <li>Automated manual tasks to improve bot-building process efficiency by up to 90%.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tcard">
-          <div class="tcard-header">
-            <div class="tcard-dot red"></div>
-            <div class="tcard-dot amber"></div>
-            <div class="tcard-dot green"></div>
-            <span class="tcard-company-name">mangalore_infotech.sh</span>
-            <span class="tcard-period">Jul 2018&ndash;Nov 2020</span>
-          </div>
-          <div class="tcard-body">
-            <p class="tcard-role">Software Engineer &mdash; Mangalore Infotech Solutions (Unicourt India)</p>
-            <ul class="tcard-bullets">
-              <li>Used ETL methodology to index data and make it searchable for clients using ManticoreSearch, an open-source full-text search engine.</li>
-              <li>Optimised the ETL algorithm, improving indexing performance by as much as 50%.</li>
-              <li>Improved REST API performance by 40% using asyncio.</li>
-              <li>Played a key role in migrating the full web application from Flask to FastAPI.</li>
-              <li>Worked with DynamoDB, EC2, S3, Redis, and Docker-based microservices.</li>
-              <li>Gained hands-on knowledge in Elasticsearch, Kubernetes, Kibana, and Grafana.</li>
-            </ul>
-          </div>
-        </div>
-
+        </details>
       </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">skills.json</h2>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <p class="skill-label">languages</p>
-          <div class="badge-list">
-            <span class="badge">Python</span><span class="badge">Golang</span>
-            <span class="badge">TypeScript</span><span class="badge">Lua</span>
-          </div>
+    </section>
+    <section id="about" class="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2>A bit about me</h2>
+          <p>I’m a generalist with a backend bent. I like moving between APIs, data, and infrastructure because that’s often where I find the answer to why a system behaves the way it does.</p>
+          <p>Lately, I’ve been having a lot of fun using AI coding tools as collaborators. They’ve changed how quickly I can try an idea and how I think about building things.</p>
+          <p id="personal">Away from the keyboard, I like reading books and exploring questions about philosophy and spirituality.</p>
         </div>
-        <div class="skill-group">
-          <p class="skill-label">frameworks</p>
-          <div class="badge-list">
-            <span class="badge">FastAPI</span><span class="badge">Flask</span>
-            <span class="badge">Asyncio</span><span class="badge">Celery</span>
-            <span class="badge">RabbitMQ</span><span class="badge">Kong</span>
-            <span class="badge">DragonflyDB</span><span class="badge">nginx</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <p class="skill-label">databases</p>
-          <div class="badge-list">
-            <span class="badge">PostgreSQL</span><span class="badge">MySQL</span>
-            <span class="badge">DynamoDB</span><span class="badge">Timestream</span>
-            <span class="badge">Redis</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <p class="skill-label">aws</p>
-          <div class="badge-list">
-            <span class="badge">S3</span><span class="badge">SNS</span>
-            <span class="badge">SQS</span><span class="badge">Lambda</span>
-            <span class="badge">API Gateway</span><span class="badge">Elasticsearch</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <p class="skill-label">infra</p>
-          <div class="badge-list">
-            <span class="badge">Docker</span><span class="badge">Kubernetes</span>
-            <span class="badge">Prometheus</span><span class="badge">Grafana</span>
-            <span class="badge">CI/CD</span>
-          </div>
-        </div>
+        <dl>
+          <div id="skills"><dt class="label">Tools I reach for</dt><dd>Python, Go, TypeScript, AWS, PostgreSQL, and Envoy Proxy</dd></div>
+          <div id="education"><dt class="label">Education</dt><dd>B.E. in Computer Science<br>Visvesvaraya Technological University, 2014–2018</dd></div>
+          <div><dt class="label">Name</dt><dd>Vishnumurthy. I go by Vishnu Shettigar online.</dd></div>
+        </dl>
       </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education" class="section">
-    <div class="container">
-      <h2 class="section-title">education.txt</h2>
-      <div class="tcard">
-        <div class="tcard-header">
-          <div class="tcard-dot red"></div>
-          <div class="tcard-dot amber"></div>
-          <div class="tcard-dot green"></div>
-          <span class="tcard-company-name">degree.sh</span>
-          <span class="tcard-period">2014&ndash;2018</span>
-        </div>
-        <div class="tcard-body">
-          <p class="tcard-role">Bachelor of Engineering &mdash; Computer Science</p>
-          <p class="tcard-company">Visvesvaraya Technological University (VTU) &middot; Belgaum, Karnataka</p>
-        </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Say hello.</h2>
+        <a href="mailto:vishnushettigar709@gmail.com">vishnushettigar709@gmail.com</a>
       </div>
-    </div>
-  </section>
-
-  <!-- PERSONAL -->
-  <section id="personal" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">personal.sh</h2>
-      <p class="section-comment"># beyond the code — more coming soon</p>
-      <div class="personal-grid">
-        <div class="personal-card">
-          <p class="personal-card-title">> hobbies &amp; interests</p>
-          <p class="personal-card-body coming-soon">// coming soon</p>
-        </div>
-        <div class="personal-card">
-          <p class="personal-card-title">> travel &amp; adventures</p>
-          <p class="personal-card-body coming-soon">// coming soon</p>
-        </div>
-        <div class="personal-card">
-          <p class="personal-card-title">> side projects</p>
-          <p class="personal-card-body coming-soon">// coming soon</p>
-        </div>
+      <div class="socials">
+        <a href="https://github.com/vishnushettigar">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/vishnu-shettigar-16045155/">LinkedIn ↗</a>
       </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2 class="section-title">contact.sh</h2>
-      <p class="section-comment"># have something to say? run one of these</p>
-      <div class="contact-list">
-        <a href="mailto:vishnushettigar709@gmail.com" class="contact-item">
-          <span class="contact-cmd">$ open</span>
-          <span class="contact-label">email</span>
-          <span class="contact-val">vishnushettigar709@gmail.com</span>
-        </a>
-        <a href="https://github.com/vishnushettigar" target="_blank" rel="noopener noreferrer" class="contact-item">
-          <span class="contact-cmd">$ open</span>
-          <span class="contact-label">github</span>
-          <span class="contact-val">github.com/vishnushettigar</span>
-        </a>
-        <a href="https://www.linkedin.com/in/vishnu-shettigar-16045155/" target="_blank" rel="noopener noreferrer" class="contact-item">
-          <span class="contact-cmd">$ open</span>
-          <span class="contact-label">linkedin</span>
-          <span class="contact-val">linkedin.com/in/vishnu-shettigar</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <p>visitor@portfolio:~$ <span>echo "&copy; 2026 Vishnu Shettigar — auto-deployed via GitHub Actions"</span></p>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
