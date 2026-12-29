@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,7 +27,7 @@
     <section id="hero" class="hero wrap" aria-labelledby="hero-title">
       <div>
         <p class="label hero-label"><span class="dot"></span> Staff Software Engineer · Bengaluru, India</p>
-        <h1 id="hero-title">I like figuring out <em>how things work.</em></h1>
+        <h1 id="hero-title">I like figuring out <em>how things <span>work.</span></em></h1>
         <p class="intro">I’m Vishnu, a staff software engineer at Netskope. I work on APIs, cloud infrastructure, and the systems behind them. Beyond work, I’m usually tinkering with a tool I’ve just picked up.</p>
         <a class="button" href="#work">See selected work <span aria-hidden="true">↓</span></a>
       </div>
@@ -34,13 +35,22 @@
         <div class="trace-top label"><span>API gateway / Netskope</span><span class="dot"></span></div>
         <div class="trace-body">
           <div class="metric">60<span>ms</span></div>
-          <p class="trace-caption">p99 response time, down from 500 ms</p>
-          <div class="bars" aria-hidden="true">
-            <div><span>Before</span><i></i></div>
-            <div><span>After</span><i></i></div>
+          <img src="assets/gateway.svg" alt="">
+          <p class="trace-caption">p99 response time · 88% lower</p>
+          <div class="bars">
+            <div><span>Before</span><i></i><span>500 ms</span></div>
+            <div><span>After</span><i></i><span>60 ms</span></div>
           </div>
         </div>
-        <figcaption class="label">Gateway latency before and after optimization</figcaption>
+        <figcaption>
+          <span class="label">Gateway latency</span>
+          <button type="button" hidden>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2 2v5h5M2.2 7a6 6 0 1 1 1 4"/>
+            </svg>
+            Replay at ⅕ speed
+          </button>
+        </figcaption>
       </figure>
     </section>
     <section id="work" class="work wrap" aria-labelledby="work-title">

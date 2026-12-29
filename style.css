@@ -37,24 +37,48 @@ nav a:hover { text-decoration: underline; }
 .label { font: 400 .72rem/1.4 var(--mono); letter-spacing: .075em; text-transform: uppercase; }
 .hero-label { display: flex; align-items: center; gap: 9px; color: var(--muted); }
 .dot { display: inline-block; flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: #528357; }
-h1 { font-size: clamp(3rem, 6vw, 6rem); letter-spacing: -.065em; line-height: .99; margin-block: 21px 23px; }
+h1 { font-size: clamp(2.25rem, 6.1vw, 4.95rem); letter-spacing: -.065em; line-height: .99; margin-block: 21px 23px; }
 h1 em { display: block; font-style: normal; color: #35694b; }
-.intro { max-width: 46ch; color: var(--muted); font-size: 1.12rem; }
+h1 em span { position: relative; white-space: nowrap; }
+h1 em span::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 .01em 0;
+  height: .12em;
+  border-top: .065em solid #b4d45b;
+  border-radius: 50%;
+  transform: rotate(-3deg);
+}
+.intro { text-wrap: pretty; max-width: 46ch; color: var(--muted); font-size: 1.12rem; }
 .button { display: inline-flex; gap: 22px; align-items: center; margin-top: 27px; padding: 11px 16px; border-radius: 5px; background: var(--ink); color: var(--paper); font-size: .91rem; font-weight: 600; text-decoration: none; }
 .button:hover { background: #35694b; }
 .trace { background: var(--ink); border: 1px solid #31483b; color: #edf2e5; border-radius: 13px; overflow: hidden; }
 .trace-top, .trace figcaption { padding: 16px 22px; color: #c1cfbb; }
 .trace-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #415449; }
 .trace .dot { background: var(--acid); }
-.trace-body { padding: 27px 22px 31px; background-image: linear-gradient(#ffffff0a 1px, transparent 1px), linear-gradient(90deg, #ffffff0a 1px, transparent 1px); background-size: 22px 22px; }
-.metric { font-size: clamp(4rem, 8vw, 7rem); color: var(--acid); line-height: .9; letter-spacing: -.1em; font-weight: 600; }
+.trace-body { display: grid; grid-template-columns: 1fr 46%; padding: 24px 22px; background-image: linear-gradient(#ffffff0a 1px, transparent 1px), linear-gradient(90deg, #ffffff0a 1px, transparent 1px); background-size: 22px 22px; }
+.trace-body img { grid-column: 2; grid-row: 1 / 3; width: 100%; align-self: center; }
+.metric { align-self: end; font-size: clamp(3.6rem, 7.5vw, 6.5rem); color: var(--acid); line-height: .9; letter-spacing: -.1em; font-weight: 600; }
 .metric span { font-size: .42em; margin-left: .22em; letter-spacing: -.06em; }
 .trace-caption { margin-top: 12px; font-size: .88rem; }
-.bars { display: grid; gap: 11px; margin-top: 28px; }
-.bars div { display: grid; grid-template-columns: 52px 1fr; align-items: center; gap: 10px; font: .72rem var(--mono); color: #c1cfbb; }
-.bars i { height: 8px; background: #859b87; border-radius: 2px; }
+.bars { grid-column: 1 / -1; display: grid; gap: 11px; margin-top: 22px; }
+.bars div { display: grid; grid-template-columns: 45px 1fr 48px; align-items: center; gap: 10px; font: .72rem var(--mono); color: #c1cfbb; }
+.bars div span:last-child { text-align: right; }
+.bars i { transform-origin: left; height: 8px; background: #859b87; border-radius: 2px; }
 .bars div + div i { width: 12%; background: var(--acid); }
-.trace figcaption { border-top: 1px solid #415449; }
+.trace figcaption { border-top: 1px solid #415449; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding-block: 9px; min-height: 58px; }
+.trace button {
+  background: none;
+  border: 0;
+  padding: 10px 0;
+  font: .78rem var(--mono);
+  color: var(--acid);
+  cursor: pointer;
+}
+.trace button svg { vertical-align: middle; margin-right: 3px; }
+.trace button:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+
 .work, .experience { border-top: 1px solid var(--line); padding-block: 43px 67px; }
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin-bottom: 23px; }
 .section-heading a { font-size: .88rem; }
@@ -92,6 +116,7 @@ footer a { overflow-wrap: anywhere; }
 @media (max-width: 850px) {
   .wrap { width: min(100% - 48px, 1140px); }
   .hero { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: clamp(2.25rem, 12.2vw, 4rem); }
   .trace { max-width: 540px; }
 }
 

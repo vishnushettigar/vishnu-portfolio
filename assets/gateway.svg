@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" fill="none" stroke="#d5ed82" stroke-linejoin="round">
+  <defs>
+    <g id="layer">
+      <path d="M48 0v13l62 31 62-31V0" fill="#263e32"/>
+      <path d="M110 31v13l62-31V0" fill="#405a40"/>
+      <path d="M48 0l62-31 62 31-62 31Z" fill="#223b2e"/>
+      <path d="M57 11l4 2m4 2 4 2m4 2 4 2" stroke-width="3"/>
+      <path d="M125 30l34-17" stroke="#93b477" stroke-width="2"/>
+    </g>
+  </defs>
+  <g stroke="#789575">
+    <path d="M0 61l52 26m-45 9 28 14 40-20m-58 50 44-22 49 25 39-20 22 11 39-20M132 77l62-31m-53 36 39-19 39 19m-60 0 49 25M80 49 35 26 11 38"/>
+    <path d="M21 80l28 14m131-2 22-11M87 133l-23 12" stroke-dasharray="3 4"/>
+  </g>
+  <g fill="#d5ed82">
+    <circle cx="11" cy="38" r="3"/><circle cx="194" cy="46" r="3"/>
+    <circle cx="7" cy="96" r="3"/><circle cx="171" cy="134" r="3"/>
+    <circle cx="17" cy="140" r="3"/><circle cx="208" cy="107" r="3"/>
+  </g>
+  <use href="#layer" y="97"/>
+  <use href="#layer" y="69"/>
+  <use href="#layer" y="41"/>
+  <path fill="#d5ed82" d="M71 41l39-19 39 19-39 19Z"/>
+  <path stroke="#172922" stroke-width="3" d="m102 35-12 6 12 6m16-12 12 6-12 6m-3-14-10 16"/>
+</svg>
