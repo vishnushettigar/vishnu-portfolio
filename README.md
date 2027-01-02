@@ -4,8 +4,8 @@ Astro builds the portfolio and Markdown posts into a static site. Only dist/ is 
 
 ## Write and publish
 
-1. Visit https://vishnushettigar.com/admin/ on a trusted device. Choose Login with GitHub. The popup is a custom token form on the same site.
-2. Create an expiring fine-grained token on GitHub. Select only vishnushettigar/vishnu-portfolio and give Contents and Pull requests read and write permission. Enter it in the popup. Never commit a token. Decap retains it in localStorage until logout. Scripts on this origin can access that storage. Revoke the token on GitHub if the device is lost or compromised.
+1. Visit https://vishnushettigar.com/admin/ on a trusted device. Choose Login with GitHub and authorize the private GitHub App as vishnushettigar.
+2. Decap stores the OAuth access token in browser localStorage until logout. After expiry, sign in again. The PHP handler keeps the client secret in .portfolio-github.json above public_html on Hostinger. It discards the app private key and does not retain refresh tokens. Only the owner may register the app via /admin/github.php?setup=1 and install it on vishnu-portfolio alone.
 3. Choose Blog → ＋ Post. Enter a title, summary, date and article. Tags are optional. Save creates a draft on a GitHub branch. The repository is public, including draft branches and images.
 4. In Workflow move the post through In Review to Ready, then publish. This merges the post to main. Check the Deploy to Hostinger run under Actions. The date field controls ordering, not scheduling.
 

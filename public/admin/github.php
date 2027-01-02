@@ -117,7 +117,7 @@ if ($setup) {
     $manifest = [
         'name' => 'Vishnu Shettigar Blog Editor', 'url' => SITE,
         'redirect_url' => CALLBACK, 'callback_urls' => [CALLBACK], 'setup_url' => SITE . '/admin/',
-        'public' => false, 'hook_attributes' => ['active' => false],
+        'public' => false, 'hook_attributes' => ['url' => SITE . '/admin/', 'active' => false],
         'default_permissions' => ['contents' => 'write', 'pull_requests' => 'write'],
     ];
     ?>
