@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>Sign in to write</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap reading">
+    <p class="label">Vishnu Shettigar / Editor</p>
+    <h1>Sign in to write</h1>
+    <p><a href="https://github.com/settings/personal-access-tokens/new?name=Portfolio+editor&amp;contents=write&amp;pull_requests=write" target="_blank" rel="noopener noreferrer">Create a fine-grained GitHub token ↗</a> for <strong>vishnu-portfolio</strong> only. Give Contents and Pull requests read and write access. Choose a short expiration.</p>
+    <p>Decap remembers this token in browser storage until you sign out. Use a trusted device. Saved drafts are public on GitHub.</p>
+    <hr>
+    <form>
+      <label>Fine-grained token <input type="password" autocomplete="off" required pattern="github_pat_[a-zA-Z0-9_]+" placeholder="github_pat_…"></label>
+      <button class="button" disabled>Continue to Decap</button>
+    </form>
+    <p id="status">Start sign-in from <a href="/admin/">the editor</a>.</p>
+  </main>
+  <script src="/admin/sign-in.js"></script>
+</body>
+</html>

@@ -1,29 +1,11 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Vishnu Shettigar, a staff software engineer and generalist in Bengaluru. Selected work on APIs, infrastructure, and event-driven systems.">
-  <meta name="theme-color" content="#f5f4ed">
-  <title>Vishnu Shettigar — Staff Software Engineer</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script defer src="script.js"></script>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#hero"><span aria-hidden="true">vs.</span> Vishnu Shettigar</a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main id="main">
+---
+import Layout from '../components/Layout.astro';
+import Posts from '../components/Posts.astro';
+import { published } from '../posts';
+const posts = await published();
+---
+<Layout title="Vishnu Shettigar — Staff Software Engineer" description="Vishnu Shettigar, a staff software engineer and generalist in Bengaluru. Selected work on APIs, infrastructure, and event-driven systems.">
+  <script is:inline defer src="/script.js"></script>
     <section id="hero" class="hero wrap" aria-labelledby="hero-title">
       <div>
         <p class="label hero-label"><span class="dot"></span> Staff Software Engineer · Bengaluru, India</p>
@@ -35,7 +17,7 @@
         <div class="trace-top label"><span>API gateway / Netskope</span><span class="dot"></span></div>
         <div class="trace-body">
           <div class="metric">60<span>ms</span></div>
-          <img src="assets/gateway.svg" alt="">
+          <img src="/assets/gateway.svg" alt="">
           <p class="trace-caption">p99 response time · 88% lower</p>
           <div class="bars">
             <div><span>Before</span><i></i><span>500 ms</span></div>
@@ -112,6 +94,10 @@
         </details>
       </div>
     </section>
+    {posts.length > 0 && <section class="wrap work">
+      <div class="section-heading"><h2>Latest writing</h2><a href="/blog/">All posts ↗</a></div>
+      <Posts posts={posts.slice(0, 3)} />
+    </section>}
     <section id="about" class="about">
       <div class="wrap about-grid">
         <div>
@@ -127,18 +113,4 @@
         </dl>
       </div>
     </section>
-  </main>
-  <footer id="contact">
-    <div class="wrap footer-grid">
-      <div>
-        <h2>Say hello.</h2>
-        <a href="mailto:vishnushettigar709@gmail.com">vishnushettigar709@gmail.com</a>
-      </div>
-      <div class="socials">
-        <a href="https://github.com/vishnushettigar">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/vishnu-shettigar-16045155/">LinkedIn ↗</a>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+</Layout>

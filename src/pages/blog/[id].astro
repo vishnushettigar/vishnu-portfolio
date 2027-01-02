@@ -1,0 +1,24 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../components/Layout.astro';
+import { published, metadata } from '../../posts';
+export async function getStaticPaths() {
+  return (await published()).map(post => ({ params: { id: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const sections = headings.filter(h => h.depth === 2);
+---
+<Layout title={post.data.title + ' — Vishnu Shettigar'} description={post.data.description} article>
+  <article class="wrap reading">
+    <a href="/blog/">← All posts</a>
+    <h1>{post.data.title}</h1>
+    <p class="label">{metadata(post)} · Vishnu Shettigar</p>
+    <p>{post.data.tags?.join(' · ')}</p>
+    {sections.length > 1 && <details>
+      <summary>On this page</summary>
+      <ol>{sections.map(h => <li><a href={'#' + h.slug}>{h.text}</a></li>)}</ol>
+    </details>}
+    <div class="prose"><Content /></div>
+  </article>
+</Layout>

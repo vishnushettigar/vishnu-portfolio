@@ -135,3 +135,25 @@ footer a { overflow-wrap: anywhere; }
   .period { grid-row: 2; }
   .footer-grid { flex-direction: column; align-items: start; }
 }
+
+.reading { max-width: 740px; padding-block: clamp(44px, 7vw, 96px); min-height: 70vh; overflow-wrap: anywhere; }
+.reading h1 { font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.06; }
+.reading .label, .post p { color: var(--muted); }
+.post { display: block; text-decoration: none; border-top: 1px solid var(--line); padding-block: 26px; }
+.post:hover h3 { text-decoration: underline; }
+.post h3 { font-size: 1.75rem; margin-top: 8px; }
+.post small { display: block; margin-top: 12px; color: #35694b; }
+.empty { background: var(--ink); color: var(--paper); padding: clamp(24px, 5vw, 54px); border-radius: 12px; }
+.empty .label { color: var(--acid); }
+.empty h2 { margin-block: 20px; }
+.empty .button { background: var(--acid); color: var(--ink); }
+.prose { margin-top: 38px; font-size: 1.15rem; line-height: 1.75; }
+.prose > * + * { margin-top: 1.2em; }
+.prose h2 { font-size: 2rem; margin-top: 1.6em; }
+.prose img { max-width: 100%; height: auto; }
+.prose pre, .prose table { display: block; max-width: 100%; overflow-x: auto; padding: 1em; border-radius: 8px; }
+.prose code { font-size: .9em; }
+.prose blockquote { margin-inline: 0; border-left: 4px solid #528357; padding-left: 18px; }
+@media (max-width: 480px) {
+  nav { width: 100%; justify-content: space-between; }
+}

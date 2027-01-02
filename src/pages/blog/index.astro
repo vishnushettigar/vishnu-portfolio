@@ -1,0 +1,19 @@
+---
+import Layout from '../../components/Layout.astro';
+import Posts from '../../components/Posts.astro';
+import { published } from '../../posts';
+const posts = await published();
+---
+<Layout title="Blog — Vishnu Shettigar" description="Notes on software engineering, tools and things I’m curious about.">
+  <section class="wrap reading">
+    <div class="section-heading"><h1>Blog</h1><a href="/rss.xml">RSS ↗</a></div>
+    {posts.length ? <Posts posts={posts} /> : (
+      <div class="empty">
+        <span class="label">From Vishnu’s notebook</span>
+        <h2>First post coming soon.</h2>
+        <p>In the meantime, explore some of the systems I’ve worked on.</p>
+        <a class="button" href="/#work">See selected work ↗</a>
+      </div>
+    )}
+  </section>
+</Layout>

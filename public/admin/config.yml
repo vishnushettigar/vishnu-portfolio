@@ -1,0 +1,28 @@
+backend:
+  name: github
+  repo: vishnushettigar/vishnu-portfolio
+  branch: main
+  base_url: https://vishnushettigar.com
+  auth_endpoint: admin/sign-in.html
+  auth_scope: public_repo
+site_url: https://vishnushettigar.com
+display_url: https://vishnushettigar.com
+publish_mode: editorial_workflow
+media_folder: public/uploads
+public_folder: /uploads
+collections:
+  - name: blog
+    label: Blog
+    label_singular: Post
+    folder: src/content/blog
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{slug}}"
+    preview_path: "blog/{{slug}}/"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Summary, name: description, widget: text, hint: "Shown in the blog index, homepage and search results. Drafts in this repository are public on GitHub." }
+      - { label: Date, name: date, widget: datetime, hint: "Display date only. Publishing goes live immediately after deployment." }
+      - { label: Tags, name: tags, widget: list, required: false }
+      - { label: Article, name: body, widget: markdown }
