@@ -3,8 +3,7 @@ backend:
   repo: vishnushettigar/vishnu-portfolio
   branch: main
   base_url: https://vishnushettigar.com
-  auth_endpoint: admin/sign-in.html
-  auth_scope: public_repo
+  auth_endpoint: admin/github.php
 site_url: https://vishnushettigar.com
 display_url: https://vishnushettigar.com
 publish_mode: editorial_workflow
