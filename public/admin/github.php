@@ -107,7 +107,7 @@ if (isset($_GET['code']) || isset($_GET['error']) || isset($_GET['state'])) {
 }
 
 $setup = !file_exists($store);
-if ($setup && !isset($_GET['setup'])) redirectTo('/admin/sign-in.html');
+if ($setup && !isset($_GET['setup'])) stop('GitHub login has not been configured.', 503);
 if (!$setup && isset($_GET['setup'])) redirectTo('/admin/');
 if ($setup && !is_writable(dirname($store))) stop('Private configuration directory unavailable.', 503);
 $state = bin2hex(random_bytes(32));
